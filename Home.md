@@ -14,4 +14,4 @@ You can collaborate or open issue for asking question.
 
 This project is for Free Code Camp Roma.
 
-Contributors: LordKenzo and Spartaco. Join us ;)
+Contributors: LordKenzo and Spartano. Join us ;)
