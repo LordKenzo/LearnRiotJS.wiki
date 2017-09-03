@@ -9,6 +9,10 @@ These are the prerequisites for this guide:
 - [IIFE and Pattern of Using Libraries](#iife-and-pattern-of-using-libraries)
 - [Modules and Exports](#modules-and-exports)
 
+[Version 0.1](version-0.1)
+[Version 0.2](version-0.2)
+[Version 0.3](version-0.3)
+
 ## Functions
 
 As all other objects, Function objects can be created using the new operator:
