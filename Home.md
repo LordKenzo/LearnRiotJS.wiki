@@ -4,14 +4,13 @@
 
 I think that the best way to learn Javascript is by reading and understanding how to write a library, so, here we are, starting with the version 1.0.0 of RiotJS, because it's more easily to understand and we delete all the functions, then we reinsert them each time we studied a specific core function.
 
-These are the prerequisites for this guide:
-- [Functions](#functions)
-- [IIFE and Pattern of Using Libraries](#iife-and-pattern-of-using-libraries)
-- [Modules and Exports](#modules-and-exports)
-
-[Version 0.1](version-0.1)
-[Version 0.2](version-0.2)
-[Version 0.3](version-0.3)
+- Prerequisites for this guide:
+     - [Functions](#functions)
+     - [IIFE and Pattern of Using Libraries](#iife-and-pattern-of-using-libraries)
+     - [Modules and Exports](#modules-and-exports)
+- [Version 0.1](version-0.1)
+- [Version 0.2](version-0.2)
+- [Version 0.3](version-0.3)
 
 ## Functions
 
